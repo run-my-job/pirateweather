@@ -5,14 +5,10 @@ permissions:
   issues: write
   pull-requests: write
 
-on:
-  push:
-  pull_request:
-  schedule:
-    - cron: '0 6 * * 6'
+on: push
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Download source
         uses: actions/checkout@v4.2.2
